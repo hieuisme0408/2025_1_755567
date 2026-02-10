@@ -1,0 +1,17 @@
+# Compiled class files
+*.class
+
+# High score data (optional - remove this line if you want to commit high scores)
+highscore.dat
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS specific
+.DS_Store
+Thumbs.db
+
