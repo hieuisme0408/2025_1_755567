@@ -2,7 +2,7 @@
 
 ## 1. GIỚI THIỆU DỰ ÁN
 
-**Tetris Game** là một trò chơi xếp hình cổ điển được phát triển bằng Java với giao diện đồ họa Swing. Dự án được xây dựng nhằm mục đích học tập và thực hành lập trình hướng đối tượng.
+**Tetris Game** là một trò chơi xếp hình cổ điển được phát triển bằng Java với giao diện đồ họa Swing.
 
 **Tính năng chính:**
 - 7 loại Tetromino chuẩn (I, J, L, O, S, T, Z)
@@ -96,7 +96,7 @@ TetrisGame/
 │
 ├── highscore.dat            # File lưu điểm cao (tự động tạo)
 │
-└── HUONG_DAN_GAME.md       # Hướng dẫn 
+└── README.md       # Hướng dẫn 
 ```
 
 
