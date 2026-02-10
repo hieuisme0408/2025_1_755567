@@ -94,6 +94,9 @@ TetrisGame/
 ├── Tetromino.java           # Tetromino shapes và colors
 ├── HighScoreManager.java    # High score management
 │
+├── run.bat                  # Script chạy game (Windows)
+├── run.sh                   # Script chạy game (Linux/macOS)
+│
 ├── highscore.dat            # File lưu điểm cao (tự động tạo)
 │
 └── README.md       # Hướng dẫn 
@@ -136,7 +139,31 @@ java -version
 javac -version
 ```
 
-### 5.3. Biên dịch và chạy
+### 5.3. Chạy game bằng script (Khuyến nghị - Dễ nhất)
+
+Dự án cung cấp sẵn các script tự động biên dịch và chạy game:
+
+**Windows:**
+1. Double-click vào file `run.bat`
+2. Hoặc mở Command Prompt tại folder project và gõ:
+```cmd
+run.bat
+```
+
+**Linux/macOS:**
+1. Mở Terminal tại folder project
+2. Cấp quyền thực thi (chỉ cần làm một lần):
+```bash
+chmod +x run.sh
+```
+3. Chạy script:
+```bash
+./run.sh
+```
+
+### 5.4. Biên dịch và chạy thủ công
+
+Nếu không muốn dùng script, bạn có thể biên dịch và chạy thủ công:
 
 **Bước 1: Biên dịch các file .java**
 
